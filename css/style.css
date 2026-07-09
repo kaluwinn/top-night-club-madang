@@ -1,0 +1,551 @@
+/* ==========================================
+   TOP NIGHT CLUB MADANG
+   ORIGINAL NIGHTCLUB STYLE CSS
+========================================== */
+
+
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;900&family=Poppins:wght@300;400;600;700&display=swap');
+
+
+* {
+
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+
+}
+
+
+body {
+
+    font-family:'Poppins', sans-serif;
+
+    color:white;
+
+    background:
+
+    linear-gradient(
+
+        135deg,
+
+        #080014,
+
+        #250040,
+
+        #600060,
+
+        #080014
+
+    );
+
+    background-size:400% 400%;
+
+    animation:bgAnimation 15s infinite alternate;
+
+}
+
+
+
+
+@keyframes bgAnimation {
+
+    from {
+
+        background-position:left;
+
+    }
+
+
+    to {
+
+        background-position:right;
+
+    }
+
+}
+
+
+
+
+
+/* HEADER */
+
+
+header {
+
+    position:fixed;
+
+    top:0;
+
+    width:100%;
+
+    z-index:1000;
+
+    background:rgba(0,0,0,0.75);
+
+    backdrop-filter:blur(15px);
+
+    border-bottom:2px solid gold;
+
+}
+
+
+
+nav {
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    padding:15px 7%;
+
+}
+
+
+
+
+
+/* LOGO */
+
+
+.brand {
+
+    display:flex;
+
+    align-items:center;
+
+    gap:15px;
+
+}
+
+
+
+.brand img {
+
+    width:80px;
+
+    height:80px;
+
+    object-fit:contain;
+
+    border-radius:50%;
+
+    border:3px solid gold;
+
+    background:black;
+
+    padding:5px;
+
+    box-shadow:
+
+    0 0 15px gold,
+
+    0 0 40px #ff00cc;
+
+}
+
+
+
+.brand h1 {
+
+    font-family:'Orbitron', sans-serif;
+
+    font-size:22px;
+
+    color:#FFD700;
+
+}
+
+
+
+.brand p {
+
+    font-size:12px;
+
+    color:#ddd;
+
+}
+
+
+
+
+
+/* NAVIGATION */
+
+
+nav ul {
+
+    display:flex;
+
+    list-style:none;
+
+    gap:25px;
+
+}
+
+
+
+nav ul li a {
+
+    color:white;
+
+    text-decoration:none;
+
+    font-weight:bold;
+
+    transition:.3s;
+
+}
+
+
+
+nav ul li a:hover {
+
+    color:#ff00cc;
+
+}
+
+
+
+
+
+/* MAIN SECTIONS - THE BUBBLES */
+
+
+section {
+
+    margin:50px 5%;
+
+    padding:70px 8%;
+
+    text-align:center;
+
+    background:
+
+    rgba(0,0,0,0.35);
+
+    border-radius:30px;
+
+    backdrop-filter:blur(12px);
+
+    border:1px solid rgba(255,215,0,.3);
+
+    box-shadow:
+
+    0 0 30px rgba(255,0,204,.3);
+
+}
+
+
+
+section h2 {
+
+    color:#FFD700;
+
+    font-family:'Orbitron';
+
+    font-size:40px;
+
+    margin-bottom:30px;
+
+}
+
+
+
+
+
+
+
+/* HERO */
+
+
+.hero {
+
+    height:100vh;
+
+    background:
+
+    linear-gradient(
+
+    rgba(0,0,0,.5),
+
+    rgba(20,0,40,.8)
+
+    ),
+
+    url("../images/club.jpg");
+
+
+    background-size:cover;
+
+    background-position:center;
+
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    flex-direction:column;
+
+    text-align:center;
+
+}
+
+
+
+.hero h2 {
+
+    font-size:60px;
+
+    text-shadow:
+
+    0 0 20px #ff00cc,
+
+    0 0 50px purple;
+
+}
+
+
+
+
+
+/* CARDS / EVENT BUBBLES */
+
+
+.card {
+
+    background:
+
+    linear-gradient(
+
+        135deg,
+
+        rgba(80,0,120,.9),
+
+        rgba(255,0,204,.5)
+
+    );
+
+
+    padding:30px;
+
+
+    max-width:500px;
+
+
+    margin:25px auto;
+
+
+    border-radius:30px;
+
+
+    border:1px solid gold;
+
+
+    box-shadow:
+
+    0 0 25px rgba(255,0,204,.6);
+
+
+    transition:.4s;
+
+
+}
+
+
+
+.card:hover {
+
+    transform:translateY(-10px);
+
+    box-shadow:
+
+    0 0 40px gold;
+
+}
+
+
+
+.card h3 {
+
+    color:#FFD700;
+
+    margin-bottom:15px;
+
+}
+
+
+
+
+
+
+/* GALLERY */
+
+
+.gallery {
+
+    display:grid;
+
+    grid-template-columns:repeat(3,1fr);
+
+    gap:30px;
+
+}
+
+
+
+.gallery-item {
+
+    overflow:hidden;
+
+    border-radius:25px;
+
+    border:3px solid gold;
+
+}
+
+
+
+.gallery-item img {
+
+    width:100%;
+
+    height:350px;
+
+    object-fit:cover;
+
+    transition:.5s;
+
+}
+
+
+
+.gallery-item img:hover {
+
+    transform:scale(1.1);
+
+}
+
+
+
+
+
+
+
+/* FORMS */
+
+
+form {
+
+    max-width:600px;
+
+    margin:auto;
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:20px;
+
+}
+
+
+
+input,
+textarea,
+select {
+
+    padding:15px;
+
+    background:#090014;
+
+    color:white;
+
+    border:2px solid #ff00cc;
+
+    border-radius:15px;
+
+}
+
+
+
+button {
+
+    padding:15px;
+
+    border:none;
+
+    border-radius:50px;
+
+    background:gold;
+
+    font-weight:bold;
+
+}
+
+
+
+
+
+
+/* FOOTER */
+
+
+footer {
+
+    background:black;
+
+    padding:40px;
+
+    text-align:center;
+
+    color:#aaa;
+
+}
+
+
+
+
+
+
+/* MOBILE */
+
+
+@media(max-width:768px){
+
+
+nav {
+
+    flex-direction:column;
+
+}
+
+
+nav ul {
+
+    flex-direction:column;
+
+    margin-top:20px;
+
+}
+
+
+.hero h2 {
+
+    font-size:35px;
+
+}
+
+
+.gallery {
+
+    grid-template-columns:1fr;
+
+}
+
+
+}
